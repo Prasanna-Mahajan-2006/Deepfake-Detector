@@ -102,5 +102,5 @@ Enhanced MobileNet and Frequency Domain Analysis](https://www.researchgate.net/p
 - [Prasanna Prasad Mahajan](https://github.com/Prasanna-Mahajan-2006/Deepfake-Detector)
 - [Abhineet Milind More](https://github.com/Abhineet75)
 - [Ayush Tomar](https://github.com/AyushTomar1963)
-- [Kirti Tekriwal]()
+- [Kirti Tekriwal]([Kirti Tekriwal](https://github.com/kirtitekriwal13))
 - [Tiya Mittal](https://GitHub.com/tiya27)
